@@ -1,7 +1,6 @@
 ---
 title: "Summary of Readings"
-date: 2024-02-12
-draft: true
+date: 2025-12-11
 ---
 
 A non-exhaustive list of non-fiction books in no particular order I read recently,
@@ -10,6 +9,20 @@ by the [similar posts][] of [Eli Bendersky][].
 
 [similar posts]: https://eli.thegreenplace.net/tag/book-reviews
 [Eli Bendersky]: https://eli.thegreenplace.net/
+
+## Faith
+
+ - [The Old Testament](https://www.goodreads.com/book/show/56429777-bible).
+   Reading it was a challenge of the faith. Long and often difficult to understand.
+   It is interesting to perceive how the faith of authors change over time,
+   as they refine their understanding of their Lord, in the context of their history.
+   My understanding was greatly helped by also reading concurrently:
+
+ - [Az Ószövetség keletkezése I.-II.](https://www.goodreads.com/book/show/199245743-az-sz-vets-g-keletkez-se-i--ii) by Rózsa Huba.
+   A comprehensive review of the studies of every book in the Old Testament. For each book,
+   it explains its origins, genre, historical background, content, relation to the other books,
+   and the views and theories of different scholars. This book is its own illustration
+   in a fascinating and unique way.
 
 ## History
 
