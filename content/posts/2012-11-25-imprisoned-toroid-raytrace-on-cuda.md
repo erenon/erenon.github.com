@@ -14,4 +14,6 @@ The video was rendered at 24 FPS, render time appr. 3 hours.
 
 <iframe width="480" height="360" src="http://www.youtube.com/embed/oYdYEcjz7_4" frameborder="0"> </iframe>
 
+<a href="https://www.youtube.com/watch?v=oYdYEcjz7_4">YouTube</a>
+
 [1]: https://developer.nvidia.com/optix
