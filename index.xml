@@ -6,8 +6,125 @@
     <description>Recent blogposts on erenon.hu</description>
     <generator>Hugo -- gohugo.io</generator>
     
-    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://erenon.hu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Summary of Readings</title>
+      <link>http://erenon.hu/posts/2026-11-30-summary-of-readings/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://erenon.hu/posts/2026-11-30-summary-of-readings/</guid>
+      <description>&lt;p&gt;A list of books in no particular order I read recently,
+with some recommendation. This post was inspired by the &lt;a href=&#34;https://eli.thegreenplace.net/tag/book-reviews&#34;&gt;similar posts&lt;/a&gt; of &lt;a href=&#34;https://eli.thegreenplace.net/&#34;&gt;Eli Bendersky&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;faith&#34;&gt;Faith&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/219428348&#34;&gt;The New Testament&lt;/a&gt;, the Neovulgáta and SZIT translations.
+Not the first time, nor the last. This time it appeared obvious to me,
+how the gospel of John is different from the synoptics. I also found the letter
+to the Hebrews surprisingly logical. This time I read it book by book, alongside:&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://szitkonyvek.hu/bevezetes-az-ujszovetseg-konyveibe-80506&#34;&gt;Bevezetés az Újszövetség könyveibe&lt;/a&gt; by Kocsis Imre. An excellent introduction to the
+New Testament. The first part provides a detailed overview of the historical context.
+The second part discusses each book separately, based on the (sometimes widely different)
+opinions of scholars: Contents, Authorship, Location, Teaching, with focus on linguistic particularities.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/9963483-falling-upward&#34;&gt;Falling Upward&lt;/a&gt; by Richard Rohr.
+The thesis of the book is that a persons life has two parts: In the first
+half, one builds existence, and in the second half, one should fill it with
+meaning. However, to enter the second part, the teardown of the first nature
+is required. Unfortunately, many can&amp;rsquo;t make the painful change. There are
+way to many similes and abstractions in this book.
+Usually I couldn&amp;rsquo;t summarize the page after reading it, signalling that I did not understand
+what I was reading. It feels like written by a poor quality language model,
+but it isn&amp;rsquo;t (the book predates LLM technology). The translation I got was also poor.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;science&#34;&gt;Science&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/15852&#34;&gt;Relativity: The Special and the General Theory&lt;/a&gt; by Albert Einstein.
+The Professor himself explains the Special and General Theory of Relativity,
+in supposedly simple terms. Only standard university level calculus is required,
+according to the preface. The parts I were already familiar with were clear enough,
+but by the time we got to the two dimensional creatures living inside a sphere,
+and our curving space, I got lost. Admittedly, I was using it to help me fall asleep.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/3828902&#34;&gt;Thinking In Systems: A Primer&lt;/a&gt; by Donella H. Meadows.
+A nice introduction to the &amp;ldquo;systems&amp;rdquo; concept, as practiced by the author: flows, stocks, positive and negative
+loops, then resilience, hierarchy, self organization, internal structure and events, system traps, etc.
+Concepts are enriched by (some opinionated) examples. The writing is clear and succinct.
+This book might be considered a long form expansion of the seminal paper, &lt;a href=&#34;https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/&#34;&gt;Leverage Points&lt;/a&gt;,
+but covers less ground than the longer, but more practically focused &lt;a href=&#34;https://www.goodreads.com/book/show/705418.Limits_to_Growth&#34;&gt;Limits to Growth&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;management&#34;&gt;Management&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/638739&#34;&gt;The New Economics for Industry, Government, Education&lt;/a&gt; by W. Edwards Deming.
+Looks like a collection of slides turned into a book.
+The author is a demonstrated expert on management, with some extremely
+countercultural suggestions. E.g: conventional wisdom prefers competition,
+but maybe it is just a race to the bottom, where everybody looses.
+Or: Management by KPIs are the norm, but then &lt;a href=&#34;https://en.wikipedia.org/wiki/Goodhart%27s_law&#34;&gt;Goodhart&amp;rsquo;s Law&lt;/a&gt;.
+Also see this &lt;a href=&#34;https://apenwarr.ca/log/20161226-highlights-on-quality-and-demings-work-as-it-applies-to-software-development&#34;&gt;nice overview on apenwarr&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;memoir&#34;&gt;Memoir&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/893889.Thunder_Below_&#34;&gt;Thunder Below!&lt;/a&gt; by Eugene B. Fluckey.
+Nearing the end of World War II, in the Pacific Theater, the U.S. frustrated the Japanese naval operations by submarines.
+The author, a submarine captain, revolutionized submarine warfare, by staying above for long periods, to cover a larger area,
+instead of waiting in silence under water. The book is a detailed account of the several patrols of
+the highly decorated &lt;a href=&#34;https://en.wikipedia.org/wiki/USS_Barb_(SS-220)&#34;&gt;USS Barb&lt;/a&gt;.
+While the book features some extremely risky operations (adventure!), it doesn&amp;rsquo;t hide that war is a terrible, cruel activity.
+Apart from the cold technical side, it shows the emotional side of some stories.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/50489373-sid-meier-s-memoir&#34;&gt;Memoir!&lt;/a&gt; by Sid Meier.
+An autobiography of the author of the Civilization! computer game, focusing on the games he made,
+and some personal life details. The book contains some tips on what makes a computer game good (e.g: decisions are important; no minigames),
+how to make sequels (replace third of the previous), and some general lifestyle advice.
+It is refreshing to see, that top games can be produced without yearlong crunch and constant drama (apparently).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/254439690-uram-te-mindent-tudsz&#34;&gt;Uram, te mindent tudsz&lt;/a&gt; by Hodász András.
+Autobiography. The author becomes a priest, but after getting frustrated by the strong hierarchical way the Church operates,
+and after realizing his own homosexuality, succumbing to alcoholism, quits &amp;ndash; to find peace elsewhere.
+It is written in an easy to read, flowing style. (Ongjerth Hanna also appears in the book, see below)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;literature&#34;&gt;Literature&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/68811.Momo&#34;&gt;Momo&lt;/a&gt; by Michael Ende.
+Disguised as a children&amp;rsquo;s book, this short novel delivers a strong social
+commentary for adults, on working faster and faster, ever more efficiently,
+while losing the capability of living a satisfied life.
+&amp;ldquo;Someday, when I&amp;rsquo;ve made enough money, I&amp;rsquo;m going to quit this job and do something different.&amp;rdquo;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/11455485-satantango&#34;&gt;Sátántangó&lt;/a&gt; by Krasznahorkai László.
+A captivating and sad story about how poor people let themselves ruined even more.
+Excellent writing style, and unique solutions to present specific things - No wonder the Nobel prize.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/241345573-fecskef-szek&#34;&gt;Fecskefészek&lt;/a&gt; by Ongjerth Hanna.
+Novel, mainly a criticism of strict, religious upbringing. Or even, how unprocessed trauma is inherited,
+only to reappear in different forms. I&amp;rsquo;m not sure if any character in the book has actual agency,
+they are more like inert tools the author is using to make a point. One of the main characters
+is modeled after the story of Hodász András (see above), closing the circle.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.goodreads.com/book/show/15839976&#34;&gt;Red Rising&lt;/a&gt; trilogy by Pierce Brown.
+Sci-Fi, but mostly Fiction, barely Science. Maybe sociology. An easy to read,
+book equivalent of a fast paced action movie, with several plot twists.
+Good for zoning out.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
     <item>
       <title>Summary of Readings</title>
       <link>http://erenon.hu/posts/2025-12-11-summary-of-readings/</link>
